@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+
+        function minhaFuncao(){        
+                var escolha=prompt("Escolha um número de (1 à 6)")
+        if (escolha == 1){
+            document.getElementById("um").innerHTML = "ESCOLHA";
+            
+        }
+    
+    }
+    </script>
+    <style>
+        .container,h1{
+        display: flex; 
+        text-align: center;
+        justify-content: center; 
+        align-items: center;        
+        }
+        button{
+            background-color: black;
+            color: white;
+            border-radius: 8px;
+        }        
+    </style>
+</head>
+<body>
+    <h1>Aula de JAVASCRIPT</h1>
+    <div class="container">
+    <table border="1">
+        <tr>
+            <th colspan="3" style="color: midnightblue;">TESTE DE CLIQUES</th>
+        </tr>
+        <tr>
+        <td id="um">01</td><td id="dois">02</td><td id="tres">03</td>
+        </tr>
+        <tr>
+        <td id="quatro">04</td><td id="cinco">05</td><td id="seis">06</td>
+        </tr>
+        <tr>
+        <td id="sete">07</td><td id="oito">08</td><td id="nove">09</td>
+        </tr>
+        <tr>
+        <td id="dez">10</td><td id="onze">11</td><td id="doze">12</td>
+        </tr>
+        <tr>
+            <td colspan="3" ><button type="button" onclick="minhaFuncao()">Click em mim</button></td>
+        </tr>        
+    </table>
+</div>
+</body>
+</html>
